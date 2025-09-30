@@ -6,7 +6,7 @@ The goal is to predict whether a passenger will rate their experience as **"Sati
 
 ## Features
 - Data preprocessing and cleaning of airline passenger datasets
-- **Supervised learning** models (e.g., Logistic Regression, Decision Trees, Random Forest, etc.)  
+- **Supervised learning** models (e.g., Logistic Regression, Support Vector Machine (SVM), etc.)  
 - **Unsupervised learning** approaches (e.g., clustering to find hidden patterns in passenger behavior)  
 - Model evaluation with metrics such as accuracy, precision, recall, and F1-score
 - Visualization of trends and performance
